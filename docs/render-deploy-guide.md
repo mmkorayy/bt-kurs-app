@@ -10,7 +10,7 @@ Written 2026-11-07 from Render's and Neon's official docs and from Bookpal's own
 
 - **One service.** The Express backend already serves the built frontend (`frontend/dist`), so Render runs a single web service. No separate frontend host.
 - **Database: Neon, not Render's Postgres.** Render's free Postgres expires 30 days after creation. Bookpal already uses Neon, so the test site gets its own **Neon branch** (a copy of your database that does not touch your real one).
-- **Code: your GitHub repo `mmkorayy/bt_kurs_app`, branch `main`.** Render builds from `main` and redeploys by itself every time `main` changes (that is, every time you merge a PR).
+- **Code: your GitHub repo `mmkorayy/bt-kurs-app`, branch `main`.** Render builds from `main` and redeploys by itself every time `main` changes (that is, every time you merge a PR).
 
 What Bookpal's code does on Render (checked in the code):
 
@@ -67,7 +67,7 @@ Never paste these addresses into chat, a document or a screenshot. They contain 
 ## 3. Create the web service
 
 1. In the Render dashboard click **New > Web Service**.
-2. Choose **Git Provider**, connect GitHub, and when GitHub asks which repositories Render may see, choose **Only select repositories** and pick `bt_kurs_app`.
+2. Choose **Git Provider**, connect GitHub, and when GitHub asks which repositories Render may see, choose **Only select repositories** and pick `bt-kurs-app`.
 3. Select the repository and fill in the form:
 
    | Field | Value |
